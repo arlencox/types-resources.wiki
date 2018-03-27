@@ -10,4 +10,4 @@ Interactive Theorem Prover Books/Tutorials
 * Coq: [Software Foundations](https://softwarefoundations.cis.upenn.edu/) - Benjamin Pierce et al.
 * Coq: [Certified Programming with Dependent Types](http://adam.chlipala.net/cpdt/) - Adam Chlipala
 * Isabelle/HOL: [Concrete Semantics](http://www.concrete-semantics.org/) - Tobias Nipkow and Gerwin Klein
-* HOL-Lite: [Handbook of Practical Logic and Automated Reasoning](http://www.cambridge.org/us/academic/subjects/computer-science/programming-languages-and-applied-logic/handbook-practical-logic-and-automated-reasoning?format=HB&isbn=9780521899574#m23cJzK8XKvFCt0V.97) - John Harrison
+* HOL-Light: [Handbook of Practical Logic and Automated Reasoning](http://www.cambridge.org/us/academic/subjects/computer-science/programming-languages-and-applied-logic/handbook-practical-logic-and-automated-reasoning?format=HB&isbn=9780521899574#m23cJzK8XKvFCt0V.97) - John Harrison
