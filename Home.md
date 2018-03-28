@@ -5,6 +5,7 @@
 * [Combinatory Logic](https://en.wikipedia.org/wiki/Combinatory_logic) - Wikipedia
 * [History of Lambda-calculus and Combinatory Logic](http://hope.simons-rock.edu/~pshields/cs/cmpt312/cardone-hindley.pdf) - Felice Cardone and J. Roger Hindley
 * [Lecture Notes on Curry-Howard Isomorphism](https://www.cs.cmu.edu/~fp/courses/15312-f04/handouts/23-curryhoward.pdf)
+* [Y/Fixpoint Combinator](https://en.wikipedia.org/wiki/Fixed-point_combinator) - Wikipedia
 
 Interactive Theorem Prover Books/Tutorials
 * Coq: [Software Foundations](https://softwarefoundations.cis.upenn.edu/) - Benjamin Pierce et al.
