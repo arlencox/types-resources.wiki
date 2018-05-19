@@ -6,6 +6,7 @@
 * [History of Lambda-calculus and Combinatory Logic](http://hope.simons-rock.edu/~pshields/cs/cmpt312/cardone-hindley.pdf) - Felice Cardone and J. Roger Hindley
 * [Lecture Notes on Curry-Howard Isomorphism](https://www.cs.cmu.edu/~fp/courses/15312-f04/handouts/23-curryhoward.pdf)
 * [Y/Fixpoint Combinator](https://en.wikipedia.org/wiki/Fixed-point_combinator) - Wikipedia
+* [Deciding ML typability is complete for deterministic exponential time](https://dl.acm.org/citation.cfm?id=96748) - Harry Mairson
 
 Interactive Theorem Prover Books/Tutorials
 * Coq: [Software Foundations](https://softwarefoundations.cis.upenn.edu/) - Benjamin Pierce et al.
